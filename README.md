@@ -12,6 +12,10 @@ Farming-Simulator-style instant vehicle switching (`Tab` / `Shift+Tab`) for **Di
 - **Optional On-Foot Step:** Optionally exit back on foot when cycling past the end of the roster (`Include On Foot`).
 - **Clean Switch Toast & Settings (`MODS → ⚙ CONFIG`):** Rebind Next/Previous hotkeys, pick ordering mode, or toggle the subtle `bottom_center` vehicle switch toast live without restarting.
 
+## In-game MODS menu
+
+![Quick Switch enabled in the MODS menu](assets/quick_switch_mods_menu.png)
+
 ## Installation
 
 1. Install [**DirtTown ModLoader v0.8.13+**](https://github.com/masterknack/DirtTown-ModLoader/releases).
